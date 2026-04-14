@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Food Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="menu-page">
+        <h1>RESTAURANT MENU</h1>
+        
+        <div class="section">
+            <h2>MAIN DISHES</h2>
+            <div class="item">
+                <div class="item-info"><strong>Chicken Kottu</strong><br></div>
+                <div class="price">Rs. 900</div>
+                <button class="add-btn" onclick="addToOrder('Chicken Kottu', 900)">Add</button>
+            </div>
+            <div class="item">
+                <div class="item-info"><strong>Cheese Kottu</strong><br></div>
+                <div class="price">Rs. 1100</div>
+                <button class="add-btn" onclick="addToOrder('Cheese Kottu', 1100)">Add</button>
+            </div>
+            <div class="item">
+                <div class="item-info"><strong>Egg Fried Rice</strong><br></div>
+                <div class="price">Rs. 800</div>
+                <button class="add-btn" onclick="addToOrder('Egg Fried Rice', 800)">Add</button>
+            </div>
+            <div class="item">
+                <div class="item-info"><strong>Chicken Fried Rice</strong><br></div>
+                <div class="price">Rs. 1000</div>
+                <button class="add-btn" onclick="addToOrder('Chicken Fried Rice', 1000)">Add</button>
+            </div>
+            <div class="item">
+                <div class="item-info"><strong>Cheese Pasta</strong><br></div>
+                <div class="price">Rs. 1200</div>
+                <button class="add-btn" onclick="addToOrder('Cheese Pasta', 1200)">Add</button>
+            </div>
+        
+        </div>
+
+        <div class="section">
+            <h2>DESSERTS & DRINKS</h2>
+            <div class="item">
+                <div class="item-info"><strong>Watalappam</strong></div>
+                <div class="price">Rs. 300</div>
+                <button class="add-btn" onclick="addToOrder('Watalappam', 300)">Add</button>
+            </div>
+             <div class="item">
+                <div class="item-info"><strong>Fruitsalad</strong></div>
+                <div class="price">Rs. 450</div>
+                <button class="add-btn" onclick="addToOrder('Fruitsalad', 450)">Add</button>
+            </div>
+             <div class="item">
+                <div class="item-info"><strong> pudin</strong></div>
+                <div class="price">Rs. 350</div>
+                <button class="add-btn" onclick="addToOrder('Pudin', 350)">Add</button>
+            </div>
+            <div class="item">
+                <div class="item-info"><strong>Ice Coffee</strong></div>
+                <div class="price">Rs. 250</div>
+                <button class="add-btn" onclick="addToOrder('Ice Coffee', 250)">Add</button>
+            </div>
+             <div class="item">
+                <div class="item-info"><strong>Mojito</strong></div>
+                <div class="price">Rs. 300</div>
+                <button class="add-btn" onclick="addToOrder('Mojito', 300)">Add</button>
+            </div>
+             <div class="item">
+                <div class="item-info"><strong>Milk Shake</strong></div>
+                <div class="price">Rs. 450</div>
+                <button class="add-btn" onclick="addToOrder('Milk Shake', 450)">Add</button>
+            </div>
+             <div class="item">
+                <div class="item-info"><strong>Babble Tea</strong></div>
+                <div class="price">Rs. 500</div>
+                <button class="add-btn" onclick="addToOrder('Babble Tea', 500)">Add</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="order-summary">
+        <h2>YOUR ORDER</h2>
+        <ul id="order-list" class="order-list">
+            </ul>
+        <div class="total-box">
+            Total: Rs. <span id="total-amount">0</span>
+        </div>
+        <button class="confirm-btn" onclick="confirmOrder()">Confirm Order</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
